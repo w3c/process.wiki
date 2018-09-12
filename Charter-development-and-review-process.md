@@ -4,6 +4,9 @@ This is a draft process for creating and reviewing charters. Once approved by th
 
 See https://github.com/w3c/w3process/issues/182 in general for context about the rationale for having this, and within that issue, these comments in particular: [1](https://github.com/w3c/w3process/issues/182#issue-316060142), [2](https://github.com/w3c/w3process/issues/182#issuecomment-387078913), [3](https://github.com/w3c/w3process/issues/182#issuecomment-387124626), first part of [4](https://github.com/w3c/w3process/issues/182#issuecomment-389719860).
 
+This is intended to be compatible with, but stricter than, the official W3C Process as it exists today.
+
+
 # Out of scope
 This does not attempt to define:
 * What triggers the creation of a new charter
