@@ -1,4 +1,4 @@
-| Number | Title | Disposition |
+| Number | Label | Title | Disposition |
 | ----- | ----- | ------ |
 | [#418](https://github.com/w3c/w3process/issues/418)| | Consolidate discipline-related elements | |
 | [#417](https://github.com/w3c/w3process/issues/417)| | Enable pr-preview | |
