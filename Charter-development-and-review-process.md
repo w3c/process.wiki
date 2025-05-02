@@ -1,3 +1,8 @@
+# **This page is out of date, and describes a proposal which is no longer current. It is preserved for historical reference, but should not be read as an active proposal. It is not.**
+
+
+***
+
 # Context: 
 
 This is a draft process for creating and reviewing charters. Once approved by the ProcessCG / AB, it is intended to be voluntarily followed by the team, and once well understood and well debugged, to be included in the formal W3C Process.
